@@ -1,4 +1,4 @@
-### Cableado Estructurado - LANs
+# Cableado Estructurado - LANs
 ## 1. 
 ## 2.
 ## 3. Verificar la creación y configuración de las VLANs.
