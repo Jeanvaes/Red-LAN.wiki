@@ -19,3 +19,7 @@ Una vez habilitada procedemos a utilizar el comando “show vlan” para verific
 
 ![image](https://user-images.githubusercontent.com/84819474/192109131-db5f4ac3-a07e-41ae-ab47-320e9087e280.png)
 
+## Referencias:
+[1]
+
+
