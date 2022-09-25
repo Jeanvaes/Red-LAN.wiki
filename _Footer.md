@@ -26,7 +26,8 @@ Una vez habilitada y según el procedimiento en [2] utilizaremos el comando “s
 ## 8.
 
 ## Referencias:
-[1] Redes Help. “Configuración de VLAN”. CCNA desde Cero.es/configuracion-vlan/ (Accedido: Sept. 23, 2022).
+[1] Redes Help. “Configuración de VLAN”. CCNA desde Cero. https://ccnadesdecero.es/configuracion-vlan/ (Accedido: Sept. 23, 2022).
+
 [2] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Sept. 23, 2022).
 
 
