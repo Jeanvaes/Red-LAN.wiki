@@ -3,7 +3,7 @@
 ## 2.
 ## 3. Verificar la creación y configuración de las VLANs
 
-Primero que nada, para verificar las configuraciones que realizamos en el Switch, este debe ser habilitado con la contraseña "cisco123" y el código:
+Primero que nada, para verificar las configuraciones que realizamos en el Switch, este debe ser habilitado como se muestra en [1] con la contraseña "cisco123" y el código:
 
 > I'm S5
 
@@ -15,7 +15,7 @@ Primero que nada, para verificar las configuraciones que realizamos en el Switch
 
 > Password: 
 
-Una vez habilitada procedemos a utilizar el comando “show vlan” para verificar el estado de las redes:
+Una vez habilitada y según el procedimiento en [2] utilizaremos el comando “show vlan” para verificar el estado de las redes:
 
 ![image](https://user-images.githubusercontent.com/84819474/192109131-db5f4ac3-a07e-41ae-ab47-320e9087e280.png)
 
@@ -26,6 +26,7 @@ Una vez habilitada procedemos a utilizar el comando “show vlan” para verific
 ## 8.
 
 ## Referencias:
-[1]
+[1] Redes Help. “Configuración de VLAN”. CCNA desde Cero.es/configuracion-vlan/ (Accedido: Sept. 23, 2022).
+[2] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Sept. 23, 2022).
 
 
