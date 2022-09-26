@@ -1,5 +1,5 @@
 # Cableado Estructurado - LANs
-## 1. Verificar las direcciones IP en las interfaces NIC de los PCs
+#####  1. Verificar las direcciones IP en las interfaces NIC de los PCs
 ## 2.
 ## 3. Verificar la creación y configuración de las VLANs
 
