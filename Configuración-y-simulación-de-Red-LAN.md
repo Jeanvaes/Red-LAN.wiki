@@ -81,9 +81,7 @@ La primera fue que al hacer la configuración básica algunas veces nos saltamos
 ## Referencias:
 
 [1] Redes Help. “Configuración de VLAN”. CCNA desde Cero. https://ccnadesdecero.es/configuracion-vlan/ (Accedido: Sept. 23, 2022).
-
 [2] Giret. "Uso del comando show ip interface brief". ufps.edu. http://giret.ufps.edu.co/cisco/modulos/5.0/m1/course/module11/11.3.4.4/11.3.4.4.html (Accedido: Sept. 27, 2022)
-
 [3] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Sept. 23, 2022).
 
 
