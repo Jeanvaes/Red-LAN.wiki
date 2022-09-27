@@ -43,9 +43,11 @@ Finalmente, guardaremos las configuraciones mediante el comando ‘copy running-
 
 ### 3. Verifique las direcciones IP a cada una de las interfaces NIC de los PCs. 
 
-Primero que nada, para verificar las configuraciones que realizamos en el Router1, este debe ser habilitado como se muestra en [1] con la contraseña "cisco123" y el código:
+Primero que nada podemos verificarlas desde el dispositivo al que se encuentran conectados en este caso los PC's, para verificar las configuraciones que realizamos en los Switches, estos deben ser habilitado como se muestra en [1] con la contraseña "cisco123" y el código:
 
 ![image](https://user-images.githubusercontent.com/84819474/192398456-19085dff-f17b-473d-bb35-ad691478010a.png)
+
+
 ### 4.
 ### 5. Verificar la creación y configuración de las VLANs
 
