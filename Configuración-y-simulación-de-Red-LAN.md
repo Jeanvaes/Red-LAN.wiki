@@ -223,7 +223,19 @@ Debemos tener en cuenta que en el caso de los Router podemos usar cualquiera de 
 
 ![image](https://user-images.githubusercontent.com/84819474/192416302-507cd844-cc69-4890-b4f3-ff0364fd96f7.png)
 
-### 10.
+### 10. Analizar tráfico
+
+Para analizar el tráfico generado en la LAN al verificar la conectividad entre dos PCs, en este caso desde el cmd del PC3 que se encuentra en la VLAN 10 hacemos un ping al PC6 que pertenece a la misma VLAN con una dirección IP 10.1.10.17 y analizamos el tráfico mediante la herramienta de simulación de Packet Tracer.
+
+![image](https://user-images.githubusercontent.com/99001433/192434872-8632ccfa-89a9-4b5c-9664-47a1f7c65282.png)
+
+![image](https://user-images.githubusercontent.com/99001433/192435103-c1b9a3c6-0d18-40b6-91b0-470b6f8b2139.png)
+
+Podemos ver que a los 0.033 segundos el paquete es recibido por el PC6.
+
+![image](https://user-images.githubusercontent.com/99001433/192435266-94c44060-d94e-446d-a234-e2350fcc5b92.png)
+
+Finalmente vemos como para el primer paquete enviado con el comando ping, su respuesta llega al PC3 donde es ejecutado el comando en 0.044 segundos.
 
 ## Análisis:
 
