@@ -81,18 +81,26 @@ Volvemos a habilitar el Switch de la misma forma que en el paso 3 teniendo en cu
 ### 8.
 ### 9. Verificar el Telnet desde un PC a los demás switches y al router R1
 
-Para este paso necesitamos entrar a command prompt desde cualquier PC de la red. Desde ahí hacemos ping al dispositivo que deseemos para confirmar que nuestro PC lo detecta y posteriormente utilizamos el comando telnet y la dirección IP del dispositivo que queremos controlar a distancia:
+Para este paso necesitamos entrar a command prompt desde cualquier PC de la red. Desde ahí hacemos ping al dispositivo que deseemos para confirmar que nuestro PC lo detecta y posteriormente utilizamos el comando telnet y la dirección IP del dispositivo que queremos controlar a distancia. dependiendo si es un Switch [4] o un Router [5]:
+
 
 **Switch 1:**
+
 ![image](https://user-images.githubusercontent.com/84819474/192414917-495454ad-6b9f-4b25-ae2c-848d2dab67ff.png)
 
+
 **Switch 2:**
+
 ![image](https://user-images.githubusercontent.com/84819474/192415153-7a894c99-a463-4a8a-a93f-15d2804682c5.png)
 
+
 **Switch 3:**
+
 ![image](https://user-images.githubusercontent.com/84819474/192415291-1a0898da-bb95-4ba3-b014-a02ef331f888.png)
 
+
 **Router 1:**
+
 ![image](https://user-images.githubusercontent.com/84819474/192415880-70701c6e-9948-439a-99da-c8c0658b19d1.png)
 
 Debemos tener en cuenta que en el caso de los Router podemos usar cualquiera de sus direcciones IP disponibles para realizar el telnet. Adicionalmente y de manera opcional se podemos hacer el User Access Verification para comprobar como podemos controlar tranto los Switches como el Router a distancia.
@@ -115,5 +123,9 @@ La primera fue que al hacer la configuración básica algunas veces nos saltamos
 [2] Giret. "Uso del comando show ip interface brief". ufps.edu. http://giret.ufps.edu.co/cisco/modulos/5.0/m1/course/module11/11.3.4.4/11.3.4.4.html (Accedido: Sept. 27, 2022)
 
 [3] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Sept. 23, 2022).
+
+[4] CodeStack. Youtube. _04 - Conexión Vía Telnet a un Switch [Packet Tracer 7.0 - Español]_. (Sept. 17, 2016). Accedido: Sept. 25, 2022. [Video en línea]. Disponible en: https://www.youtube.com/watch?v=WSEXZ-CCR_U
+
+[5] CodeStack. Youtube. _11 - Conexión a un Router Vía Telnet [Packet Tracer 7.0 - Español]_. (Sept. 21, 2016). Accedido: Sept. 25, 2022. [Video en línea]. Disponible en: https://www.youtube.com/watch?v=SD3e7cLgxEg
 
 
