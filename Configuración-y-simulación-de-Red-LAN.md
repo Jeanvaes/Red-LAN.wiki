@@ -155,7 +155,16 @@ Volvemos a habilitar el Switch de la misma forma que en el paso 3 teniendo en cu
 
 ![image](https://user-images.githubusercontent.com/84819474/192398438-fb432465-0abf-49fd-90c4-ac60d16e5bdc.png)
 
-### 6.
+### 6. Verificar conectividad entre PCs en la misma VLAN
+
+Para verificar la conectividad entre PCs pertenecientes a la misma VLAN podemos hacerlo desde el cmd de uno de los computadores y hacer un ping a otro dentro de la misma VLAN conociendo su IP.
+
+En este caso intentamos verificar conexión desde el PC3 al PC6 que se encuentran en la VLAN 10.
+
+![image](https://user-images.githubusercontent.com/99001433/192425592-72b7d846-fe80-49bd-968b-f9daf484c900.png)
+
+Como podemos ver, la prueba de conexión entre los pcs se realizó con éxito.
+
 ### 7. 
 ### 8.
 ### 9. Verificar el Telnet desde un PC a los demás switches y al router R1
