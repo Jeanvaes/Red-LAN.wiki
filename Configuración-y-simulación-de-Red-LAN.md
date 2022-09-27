@@ -1,7 +1,46 @@
 # Cableado Estructurado - LANs
 ## Procedimiento:
 ### 1. 
-### 2.
+### 2. Configuración básica Switches y Router
+
+Para empezar la configuración básica, entramos al modo privilegiado con el comando “enable” en el CLI de cada switch y del router. Para entrar al modo de configuración, usamos el comando “configure terminal”.
+
+#### Hostname
+
+Utilizamos el comando ‘hostname [name]’, donde [name] lo reemplazamos por el hostname que le queremos dar al switch o router. Siendo en este caso: S1, S2 y S3 para los switches y R1 para el router.
+
+#### Console password
+
+Para configurar la contraseña de consola, usamos los comandos ‘line console 0’ para entrar a la configuración de línea de consola y ‘password [password]’, donde en este caso [password] lo reemplazamos por ‘cisco123’ para agregar la contraseña de la consola. Finalmente usamos el comano ‘login’ para requerir el inicio de sesión.
+
+#### Telnet password
+
+Usamos los comandos ‘line vty 0 15’ para entrar al modo de configuración del vty, ‘password [contraseña]’, donde [contraseña] lo reemplazamos por la contraseña que queramos agregar al vty, (en este caso ‘cisco123’) y el comando ‘login’ para requerir el inicio de sesión.
+
+#### Enable password
+
+Para configurar la contraseña de modo privilegiado, usamos el comando ‘enable secret [password]’ donde [password] lo reemplazamos por ‘cisco123’.
+
+#### IP address
+
+Usamos el comandos ‘interface vlan [number]’ donde [number] lo reemplazamos por el número de la interfaz VLAN. Luego usamos el comando ‘ip address [address] [mask]’ donde [address] y [mask] lo reemplazamos por la dirección IP y subnet mask indicadas en la Tabla 1 de la guía respectivamente.
+
+#### Default gateway
+
+Usamos el comando ‘ip default-gateway [address]’ donde [address] lo reemplazamos por las direcciones indicadas en la Tabla 1 de la guía.
+
+#### Shutdown
+
+Para activar la interface usamos el comando ‘interface vlan [number]’ seguido por el comando ‘no shutdown’.
+
+#### Logon Banner
+
+Podemos configurar el mensaje mostrado al entrar al CLI de cada dispositivo mediante el  comando ‘banner motd [message]’, donde [message] lo reemplazaremos por el mensaje que queremos mostrar.
+
+#### Saving configurations
+
+Finalmente, guardaremos las configuraciones mediante el comando ‘copy running-config startup-config’.
+
 ### 3.
 ### 4.
 ### 5. Verificar la creación y configuración de las VLANs
