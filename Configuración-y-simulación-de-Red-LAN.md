@@ -72,7 +72,7 @@ En caso de que queramos consultar el estado de una dirección IP en particular p
 ### 4.
 ### 5. Verificar la creación y configuración de las VLANs
 
-Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habilitada y según el procedimiento en [3] utilizaremos el comando “show vlan” para verificar el estado de las redes:
+Volvemos a habilitar el Switch de la misma forma que en el paso 3 teniendo en cuenta [1]. Una vez habilitada y según el procedimiento en [3] utilizaremos el comando “show vlan” para verificar el estado de las redes:
 
 ![image](https://user-images.githubusercontent.com/84819474/192398438-fb432465-0abf-49fd-90c4-ac60d16e5bdc.png)
 
@@ -80,6 +80,25 @@ Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habil
 ### 7. 
 ### 8.
 ### 9. Verificar el Telnet desde un PC a los demás switches y al router R1
+
+Para este paso necesitamos entrar a command prompt desde cualquier PC de la red. Desde ahí hacemos ping al dispositivo que deseemos para confirmar que nuestro PC lo detecta y posteriormente utilizamos el comando telnet y la dirección IP del dispositivo que queremos controlar a distancia:
+
+**Switch 1:**
+![image](https://user-images.githubusercontent.com/84819474/192414917-495454ad-6b9f-4b25-ae2c-848d2dab67ff.png)
+
+**Switch 2:**
+![image](https://user-images.githubusercontent.com/84819474/192415153-7a894c99-a463-4a8a-a93f-15d2804682c5.png)
+
+**Switch 3:**
+![image](https://user-images.githubusercontent.com/84819474/192415291-1a0898da-bb95-4ba3-b014-a02ef331f888.png)
+
+**Router 1:**
+![image](https://user-images.githubusercontent.com/84819474/192415880-70701c6e-9948-439a-99da-c8c0658b19d1.png)
+
+Debemos tener en cuenta que en el caso de los Router podemos usar cualquiera de sus direcciones IP disponibles para realizar el telnet. Adicionalmente y de manera opcional se podemos hacer el User Access Verification para comprobar como podemos controlar tranto los Switches como el Router a distancia.
+
+![image](https://user-images.githubusercontent.com/84819474/192416302-507cd844-cc69-4890-b4f3-ff0364fd96f7.png)
+
 ### 10.
 
 ## Análisis:
