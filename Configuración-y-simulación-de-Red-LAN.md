@@ -1,6 +1,6 @@
 # Cableado Estructurado - LANs
 
-En este laboratiro se busca fortalecer y poner a prueba los conocimientos adquiridos en clase creando una red de área local (LAN) desde la sala de redes emulada en CISCO Packet Tracer. En adición se buscara realizar la configuración básica de dispositivos de red en este caso switch LAN y router CISCO y analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace (gateway).
+En este laboratorio se busca fortalecer y poner a prueba los conocimientos adquiridos en clase creando una red de área local (LAN) desde la sala de redes emulada en CISCO Packet Tracer. En adición se buscara realizar la configuración básica de dispositivos de red en este caso switch LAN y router CISCO y analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace (gateway).
 
 ## Procedimiento:
 ### 1. 
