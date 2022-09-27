@@ -41,13 +41,15 @@ Podemos configurar el mensaje mostrado al entrar al CLI de cada dispositivo medi
 
 Finalmente, guardaremos las configuraciones mediante el comando ‘copy running-config startup-config’.
 
-### 3.
+### 3. Verifique las direcciones IP a cada una de las interfaces NIC de los PCs. 
+
+Primero que nada, para verificar las configuraciones que realizamos en el Router1, este debe ser habilitado como se muestra en [1] con la contraseña "cisco123" y el código:
+
+![image](https://user-images.githubusercontent.com/84819474/192398456-19085dff-f17b-473d-bb35-ad691478010a.png)
 ### 4.
 ### 5. Verificar la creación y configuración de las VLANs
 
-Primero que nada, para verificar las configuraciones que realizamos en el Switch, este debe ser habilitado como se muestra en [1] con la contraseña "cisco123" y el código:
 
-![image](https://user-images.githubusercontent.com/84819474/192398456-19085dff-f17b-473d-bb35-ad691478010a.png)
 
 Una vez habilitada y según el procedimiento en [2] utilizaremos el comando “show vlan” para verificar el estado de las redes:
 
