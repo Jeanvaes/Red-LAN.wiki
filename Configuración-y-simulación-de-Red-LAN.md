@@ -165,8 +165,36 @@ En este caso intentamos verificar conexión desde el PC3 al PC6 que se encuentra
 
 Como podemos ver, la prueba de conexión entre los pcs se realizó con éxito.
 
-### 7. 
-### 8.
+### 7. Como podemos ver en el punto anterior, la prueba de conexión se realizó con éxito, lo que significa que no es necesario hacer ningún ajuste adicional a la configuración.
+
+### 8. Verificar que el STP esté configurado
+
+Para verificar que el Spanning Tree Protocol esté configurado, podemos ingresar al CLI de cualquier switch (en este caso el S1) y ejecutamos el comando ‘show spanning-tree’.
+
+Podemos ver que muestra el funcionamiento del STP para cada una de las VLAN, como se puede ver a continuación:
+
+#### VLAN 1
+
+![image](https://user-images.githubusercontent.com/99001433/192427039-b2f2420b-34e6-48ae-afb7-9b03fc6e450c.png)
+
+#### VLAN 10
+
+![image](https://user-images.githubusercontent.com/99001433/192427084-7b80940d-d822-4fc4-b7be-4c511a9789d2.png)
+
+#### VLAN 15
+
+![image](https://user-images.githubusercontent.com/99001433/192427127-47a60795-abcc-4a53-8977-cdbee6b36a7c.png)
+
+#### VLAN 30
+
+![image](https://user-images.githubusercontent.com/99001433/192427165-8c51e47d-337d-45fd-aa4c-f3423c2737b6.png)
+
+#### VLAN 99
+
+![image](https://user-images.githubusercontent.com/99001433/192427201-b0b47daf-2108-4833-a71e-348a6584ffd7.png)
+
+Podemos ver que finalmente el switch elegido como puente raíz fue el que tiene como dirección 0001.4217.5157 debido a que este tiene dirección MAC inferior.
+
 ### 9. Verificar el Telnet desde un PC a los demás switches y al router R1
 
 Para este paso necesitamos entrar a command prompt desde cualquier PC de la red. Desde ahí hacemos ping al dispositivo que deseemos para confirmar que nuestro PC lo detecta y posteriormente utilizamos el comando telnet y la dirección IP del dispositivo que queremos controlar a distancia. dependiendo si es un Switch [4] o un Router [5]:
