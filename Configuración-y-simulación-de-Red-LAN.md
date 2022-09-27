@@ -6,11 +6,13 @@ En este laboratorio se busca fortalecer y poner a prueba los conocimientos adqui
 
 ### 1. Montaje de la topología:
 
-Topología lógica:
+**Topología lógica:**
 ![image](https://user-images.githubusercontent.com/84819474/192412483-e807e086-5389-4e5b-ba9e-c7a8084899bf.png)
 
-Topología Física:
+**Topología Física:**
 ![image](https://user-images.githubusercontent.com/84819474/192412687-07714bff-bc4e-4749-afb7-ccf92576c7e8.png)
+
+**Armario de Cableado:**
 ![image](https://user-images.githubusercontent.com/84819474/192412730-be99afe5-ee5e-41af-861d-7599eac60cb5.png)
 
 ### 2. Configuración básica Switches y Router
