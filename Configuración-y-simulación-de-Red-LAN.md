@@ -47,13 +47,18 @@ Primero que nada podemos verificarlas desde el dispositivo al que se encuentran 
 
 ![image](https://user-images.githubusercontent.com/84819474/192398456-19085dff-f17b-473d-bb35-ad691478010a.png)
 
+Posteriormente haremos uso del comando #show ip interface brief para confirmar los puertos que están activados:
+
+![image](https://user-images.githubusercontent.com/84819474/192411001-22d0bb9d-fc0f-409c-b7d0-fe249b50232d.png)
+
+En caso de que queramos consultar el estado de una dirección IP en particular podemos usar #tracerout y #ping, como nen este caso que desde el Switch1 buscamos conectividad con PC1: 
+
+![image](https://user-images.githubusercontent.com/84819474/192411609-81e873e5-664d-4065-97f9-9bb68299c0a5.png)
 
 ### 4.
 ### 5. Verificar la creación y configuración de las VLANs
 
-
-
-Una vez habilitada y según el procedimiento en [2] utilizaremos el comando “show vlan” para verificar el estado de las redes:
+Volvemos a habilitar el Switch de la misma forma que en el paso 3. Una vez habilitada y según el procedimiento en [3] utilizaremos el comando “show vlan” para verificar el estado de las redes:
 
 ![image](https://user-images.githubusercontent.com/84819474/192398438-fb432465-0abf-49fd-90c4-ac60d16e5bdc.png)
 
@@ -71,8 +76,9 @@ La primera fue que al hacer la configuración básica algunas veces nos saltamos
 ## Conclusiones:
 
 ## Referencias:
+
 [1] Redes Help. “Configuración de VLAN”. CCNA desde Cero. https://ccnadesdecero.es/configuracion-vlan/ (Accedido: Sept. 23, 2022).
 
-[2] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Sept. 23, 2022).
+[3] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Sept. 23, 2022).
 
 
