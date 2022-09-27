@@ -3,7 +3,16 @@
 En este laboratorio se busca fortalecer y poner a prueba los conocimientos adquiridos en clase creando una red de área local (LAN) desde la sala de redes emulada en CISCO Packet Tracer. En adición se buscara realizar la configuración básica de dispositivos de red en este caso switch LAN y router CISCO y analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace (gateway).
 
 ## Procedimiento:
-### 1. 
+
+### 1. Montaje de la topología:
+
+Topología lógica:
+![image](https://user-images.githubusercontent.com/84819474/192412483-e807e086-5389-4e5b-ba9e-c7a8084899bf.png)
+
+Topología Física:
+![image](https://user-images.githubusercontent.com/84819474/192412687-07714bff-bc4e-4749-afb7-ccf92576c7e8.png)
+![image](https://user-images.githubusercontent.com/84819474/192412730-be99afe5-ee5e-41af-861d-7599eac60cb5.png)
+
 ### 2. Configuración básica Switches y Router
 
 Para empezar la configuración básica, entramos al modo privilegiado con el comando “enable” en el CLI de cada switch y del router. Para entrar al modo de configuración, usamos el comando “configure terminal”.
