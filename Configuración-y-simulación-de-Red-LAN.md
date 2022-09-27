@@ -69,7 +69,86 @@ En caso de que queramos consultar el estado de una dirección IP en particular p
 
 ![image](https://user-images.githubusercontent.com/84819474/192411609-81e873e5-664d-4065-97f9-9bb68299c0a5.png)
 
-### 4.
+### 4. Configuración VLANs
+
+Para configurar las VLANs podemos seguir los siguientes pasos desde el CLI de cada switch.
+
+#### Desactivar todos los puertos de los switches
+
+interface range fa0/1-24
+
+shutdown
+
+interface range gi0/1-2
+
+shutdown
+
+#### Reactivar el puerto activo en el modo de acceso
+
+interface fa0/6
+
+switchport mode access
+
+no shutdown
+
+interface fa0/13
+
+switchport mode access
+
+no shutdown
+
+#### Configurar enlaces troncales y la VLAN nativa
+
+interface range fa0/1-5
+
+switchport mode trunk
+
+switchport trunk native vlan 99
+
+no shutdown
+
+#### Crear VLANs
+
+vlan 10
+
+name Tesoreria
+
+vlan 15
+
+name Marketing
+
+vlan 30
+
+name Tecnologia
+
+vlan 99
+
+name VLAN0099
+
+#### Asignar puertos del switch a las VLANs
+
+interface range fa0/6-9
+
+switchport access vlan 30
+
+interface range fa0/10-12
+
+switchport access vlan 15
+
+interface range fa0/13-24
+
+switchport access vlan 10
+
+end
+
+#### Configurar la dirección de interfaz de administración
+
+interface vlan99
+
+ip address 10.1.99.2 255.255.255.0
+
+no shutdown
+
 ### 5. Verificar la creación y configuración de las VLANs
 
 Volvemos a habilitar el Switch de la misma forma que en el paso 3 teniendo en cuenta [1]. Una vez habilitada y según el procedimiento en [3] utilizaremos el comando “show vlan” para verificar el estado de las redes:
