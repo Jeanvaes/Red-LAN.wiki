@@ -50,7 +50,7 @@ Primero que nada podemos verificarlas desde el dispositivo al que se encuentran 
 
 ![image](https://user-images.githubusercontent.com/84819474/192398456-19085dff-f17b-473d-bb35-ad691478010a.png)
 
-Posteriormente haremos uso del comando #show ip interface brief para confirmar los puertos que están activados:
+Posteriormente haremos uso de la guía [2] y con el comando #show ip interface brief para confirmar los puertos que están activados:
 
 ![image](https://user-images.githubusercontent.com/84819474/192411001-22d0bb9d-fc0f-409c-b7d0-fe249b50232d.png)
 
@@ -81,6 +81,8 @@ La primera fue que al hacer la configuración básica algunas veces nos saltamos
 ## Referencias:
 
 [1] Redes Help. “Configuración de VLAN”. CCNA desde Cero. https://ccnadesdecero.es/configuracion-vlan/ (Accedido: Sept. 23, 2022).
+
+[2] Giret. "Uso del comando show ip interface brief". ufps.edu. http://giret.ufps.edu.co/cisco/modulos/5.0/m1/course/module11/11.3.4.4/11.3.4.4.html (Accedido: Sept. 27, 2022)
 
 [3] R. Prieto Fernández. “Configuración de VLANs en Packet Tracer”. raulprietofernandez.net. https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accedido: Sept. 23, 2022).
 
