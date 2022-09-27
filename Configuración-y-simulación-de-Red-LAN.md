@@ -230,7 +230,9 @@ Debemos tener en cuenta que en el caso de los Router podemos usar cualquiera de 
 A lo largo del desarrollo del laboratorio nos encontramos con varias dificultades, una parte de ellas fue debido a desconocimiento por lo que tuvimos que consultar en repetidas ocasiones los links en las referencias. Sin embargo, mientras hacíamos la simulación en Packet Tracer nos tropezamos con varios problemas.
 La primera fue que al hacer la configuración básica algunas veces nos saltamos pequeños pasos por accidente lo que provocaba que más adelante las Vlan no funcionaran de manera correcta o que directamente no o hicieran. Otra dificultad estuvo en todo el apartado de telnet debido a que había que hacerlo en cada dispositivo, especialmente en los Switch y Router debido a que el telnet dejaba de funcionar por momentos y por ultimo siempre estar pendientes de los puertos y revisar cuidadosamente las conexiones de los Switches y PC’s.
 
-## Conclusiones:
+## Conclusión:
+
+Según lo visto en el laboratorio, podemos concluir que las vlan o subredes son realmente útiles. Es un método fácil que nos permite trasladar y agregar fácilmente estaciones de trabajo en la red local. Además, una de sus mayores ventajas es que nos permite hacer cambios en la configuración de manera fácil y rápida a demás de controlar el trafico de red, lo que a su vez mejor exponencialmente la seguridad de la red.
 
 ## Referencias:
 
